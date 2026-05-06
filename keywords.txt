@@ -1,0 +1,4 @@
+SingleSevenSeg	KEYWORD1
+show	KEYWORD2
+clear	KEYWORD2
+dot	KEYWORD2
